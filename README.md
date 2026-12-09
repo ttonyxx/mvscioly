@@ -1,6 +1,6 @@
 # Mountain View High School Science Olympiad
 
-The public site lives in `docs/` and runs on GitHub Pages. It uses HTML, CSS, and a small JavaScript file for the mobile navigation and photo gallery.
+The public site at [mvhsscioly.com](https://mvhsscioly.com/) lives in `docs/` and runs on GitHub Pages. It uses HTML, CSS, and a small JavaScript file for the mobile navigation and photo gallery.
 
 ## Preview and publish
 
@@ -14,4 +14,4 @@ Open [localhost:8765](http://localhost:8765/). GitHub Pages publishes the **mast
 
 ## Content sources
 
-The gallery uses 20 team photos recovered from the [December 2025 Wayback capture](https://web.archive.org/web/20251231012310/https://mvhsscioly.com/). Historical results come from the [archived achievements page](https://web.archive.org/web/20210331001324/https://mvhsscioly.com/achievements). The school published the [2026 regional results](https://mvhs.mvla.net/index.php?articleID=78456200&pageID=smartSiteFeed&psqFeed=true) and [state results](https://mvhs.mvla.net/index.php?articleID=79495299&pageID=smartSiteFeed&psqFeed=true). The alumni list comes from the original PHP source, and the 2025–26 schedule is historical. The original PHP site is at the repository root.
+The gallery uses 20 team photos recovered from the [December 2025 Wayback capture](https://web.archive.org/web/20251231012310/https://mvhsscioly.com/). Historical results come from the [archived achievements page](https://web.archive.org/web/20210331001324/https://mvhsscioly.com/achievements). The school published the [2026 regional results](https://mvhs.mvla.net/index.php?articleID=78456200&pageID=smartSiteFeed&psqFeed=true) and [state results](https://mvhs.mvla.net/index.php?articleID=79495299&pageID=smartSiteFeed&psqFeed=true). The alumni list comes from the original PHP source, and the competition schedule covers the season from 2025 to 2026. The original PHP site is at the repository root.
